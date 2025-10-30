@@ -83,10 +83,10 @@ curl -X POST "http://localhost:8081/chaos/start?mode=error"
 curl -i http://localhost:8080/version
 ```
 Failover message to slack:
-![Failover](./failover-alert.png)
+![Failover](./images/failover-alert.png)
 
 Error Rate message to slack after trigger:
-![ErrorRate](./error%20rate.png)
+![ErrorRate](./images/error%20rate.png)
 
 ## View Logs
 Check NGINX container log:
@@ -94,7 +94,7 @@ Check NGINX container log:
 docker exec -it nginx_proxy tail -n 10 /var/log/nginx/access.log #(use as example to view other conatiner logs)
 ```
 After you run the above command, you'll see:
-![containerLogs](./nginx-log.png)
+![containerLogs](./images/nginx-log.png)
 
 
 ## Verify Slack Alerts
